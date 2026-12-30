@@ -38,7 +38,8 @@ export async function getAllPosts(): Promise<BlogPost[]> {
 }
 
 /**
- * Synchronous version of getAllPosts for static export
+ * Synchronous version of getAllPosts for static export.
+ * Leaves out each post with `hidden: true` in its frontmatter.
  */
 export function getAllPostsSync(): BlogPost[] {
   // Check if the directory exists
@@ -63,10 +64,14 @@ export function getAllPostsSync(): BlogPost[] {
   const markdownFiles = getMarkdownFiles(POSTS_DIRECTORY);
 
   // Parse each file and get metadata
-  const posts = markdownFiles.map((relativePath) => {
+  const posts = markdownFiles.flatMap((relativePath) => {
     const fullPath = path.join(POSTS_DIRECTORY, relativePath);
     const fileContents = fs.readFileSync(fullPath, 'utf8');
     const { data, content } = matter(fileContents);
+
+    if (data.hidden === true) {
+      return [];
+    }
 
     // Extract the date and name from filename (assuming format: YYYY-MM-DD-title.md)
     const fileName = path.basename(relativePath);

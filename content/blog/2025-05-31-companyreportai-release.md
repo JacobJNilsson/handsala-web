@@ -9,6 +9,7 @@ tags:
   - ai
   - business-intelligence
   - landing-page
+hidden: true
 ---
 # Building in Public: A Company Analysis Landing Page
 
