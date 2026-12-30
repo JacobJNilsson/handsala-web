@@ -1,6 +1,6 @@
 ---
 title: Hello World
-author: Jacob Nilsson
+author: Jacob Säker
 excerpt: Hey there! I'm Jacob, a developer passionate about exploring new ideas and technologies. Welcome to the Handsala blog, a space where I present my projects and share my journey.
 coverImage: /images/blog/jacob-in-the-style-of-Beatrix-Potter.webp
 tags:

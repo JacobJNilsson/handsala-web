@@ -1,6 +1,6 @@
 ---
 title: "Building in Public: A Company Analysis Landing Page"
-author: Jacob Nilsson
+author: Jacob Säker
 excerpt: I just shipped a new landing page for a company analysis tool idea. Here's the journey behind building companyreport.ai and what I learned about testing ideas early.
 coverImage: /images/blog/company-report.png
 tags:
