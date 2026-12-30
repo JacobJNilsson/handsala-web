@@ -51,6 +51,12 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
+## Blog posts
+
+The blog posts are Markdown files in `content/blog/`. A file name has the form `YYYY-MM-DD-address.md`. It holds the date of the post and its address: the site serves the post at `/blog/address`.
+
+To keep a post off the site, add `hidden: true` to its frontmatter.
+
 ## Building for Production
 
 To build the application for production:

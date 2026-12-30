@@ -6,6 +6,7 @@ coverImage: /images/blog/jacob-in-the-style-of-Beatrix-Potter.webp
 tags:
   - welcome
   - introduction
+hidden: true
 ---
 # Hello World
 
