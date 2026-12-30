@@ -31,13 +31,13 @@ const robotoMono = Roboto_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://handsala.com'),
-  title: "Handsala — Jacob Nilsson, developer in Gothenburg",
+  title: "Handsala — Jacob Säker, developer in Gothenburg",
   description:
-    "Handsala AB builds and runs Knyta, an AI-assisted data-ingestion engine. The company site of Jacob Nilsson: Knyta, selected work, blog, and handshake. Based in Gothenburg.",
+    "Handsala AB builds and runs Knyta, an AI-assisted data-ingestion engine. The company site of Jacob Säker: Knyta, selected work, blog, and handshake. Based in Gothenburg.",
   openGraph: {
-    title: "Handsala — Jacob Nilsson, developer in Gothenburg",
+    title: "Handsala — Jacob Säker, developer in Gothenburg",
     description:
-      "Handsala AB builds and runs Knyta, an AI-assisted data-ingestion engine. The company site of Jacob Nilsson: Knyta, selected work, blog, and handshake. Based in Gothenburg.",
+      "Handsala AB builds and runs Knyta, an AI-assisted data-ingestion engine. The company site of Jacob Säker: Knyta, selected work, blog, and handshake. Based in Gothenburg.",
     images: ['/handshake-mark.png'],
   },
   icons: [
